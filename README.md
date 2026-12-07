@@ -1,12 +1,11 @@
-# 문경준 · AI / SW 엔지니어 포트폴리오
+# Gyeong June Mun · AI Systems Portfolio
 
-- **웹 포트폴리오 (GitHub Pages)**: https://ansrudwns.github.io/ai-sw-portfolio/
-- **PDF 다운로드**: [문경준_AI_SW_포트폴리오_v4.pdf](./문경준_AI_SW_포트폴리오_v4.pdf) (6쪽 · 16:9)
+Live site: https://ansrudwns.github.io/ai-sw-portfolio/
 
-## 구성 (6쪽)
-1. **표지 & 목차**
-2. **이력 요약 및 핵심 역량** (전남대 에너지자원공학 · 암석역학 연구실 · MS AI School 8기 · KRAFTON AI R&D 본선 · SSAFY 16기)
-3. **[문서 AI · RAG]** Azure RAG 기반 계약서 위험 분석 AI (`CheckMate`)
-4. **[실시간 · 라우팅]** FastAPI · WebSocket 실시간 음성 AI 어시스턴트 (`Aira`)
-5. **[멀티모달 · 비동기 제어]** 비동기 분할 처리 기반 장시간 영상 분석 AI (`VideoAgent`)
-6. **[기초 연구]** 터널 천공(MWD) 센서 이상 탐지 · YOLOv8+OpenCV CCTV 낙석 탐지
+## Structure
+
+- **Overview (`index.html`)** — Core benchmarks across Korean legal hybrid RAG, CPU ONNX serving optimization, concurrent multimodal/voice systems, and undergraduate geotechnical research.
+- **RAG · Serving (`checkmate.html`)** — **CheckMate v1 → v2**: 8-way retrieval ablation (`Recall@1` 0.400 → 0.880), length-sorted CPU ONNX INT8 reranker (`865.91ms`, 4.0× smaller), PyMuPDF physical PII redaction, and SLM numeric grounding verification.
+- **Agents · Voice (`systems.html`)** — **VideoAgent** (KRAFTON AI R&D Hackathon async Map/Reduce + post-mortem & refinement design) and **Aira Voice Companion** (FastAPI WebSocket dual-path routing & turn-state audio guards).
+- **Research (`research.html`)** — **Tunnel Drilling (MWD)** unsupervised anomaly detection (`0.5m` depth grid, feature ablation, failure bounds) and **Open-Pit CCTV Rockfall Candidate Detection** (YOLOv8 + OpenCV `MotionDetector` geometric gate).
+- **About (`about.html`)** — Education, domain/technical training, credentials, and 3-tier technical stack.
